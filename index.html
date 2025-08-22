@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Vitrine Digital</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======== MENU FIXO ======== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">💻 Minha Vitrine</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfólio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ======== HERO / HOME ======== -->
+<section id="home" class="hero d-flex align-items-center text-white text-center">
+    <div class="container">
+        <h1 class="fw-bold display-4">Transforme sua presença online</h1>
+        <p class="lead">Sites modernos para barbearias, cosméticos e pequenos negócios</p>
+        <a href="#contato" class="btn btn-primary btn-lg mt-3">Solicitar Orçamento</a>
+    </div>
+</section>
+
+<!-- ======== SERVIÇOS ======== -->
+<section id="servicos" class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">💼 Nossos Serviços</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="p-4 border rounded shadow-sm h-100">
+                    <h4>🌐 Criação de Sites</h4>
+                    <p>Layout moderno, responsivo e otimizado para qualquer dispositivo.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 border rounded shadow-sm h-100">
+                    <h4>🎯 SEO Otimizado</h4>
+                    <p>Seja encontrado no Google e aumente suas vendas com estratégias de SEO.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 border rounded shadow-sm h-100">
+                    <h4>⚡ Hospedagem Segura</h4>
+                    <p>Servidores rápidos com certificado SSL gratuito incluído.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======== PORTFÓLIO ======== -->
+<section id="portfolio" class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">📂 Portfólio</h2>
+        <div class="row g-4">
+            <div class="col-md-4"><img src="img/site1.jpg" class="img-fluid rounded shadow-sm" alt="Exemplo 1"></div>
+            <div class="col-md-4"><img src="img/site2.jpg" class="img-fluid rounded shadow-sm" alt="Exemplo 2"></div>
+            <div class="col-md-4"><img src="img/site3.jpg" class="img-fluid rounded shadow-sm" alt="Exemplo 3"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ======== CONTATO ======== -->
+<section id="contato" class="py-5 bg-dark text-white">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">📩 Entre em Contato</h2>
+        <div class="d-flex justify-content-center">
+            <form class="p-4 bg-white text-dark rounded shadow" style="max-width: 400px; width: 100%;">
+                <div class="mb-3">
+                    <input type="text" class="form-control form-control-sm" placeholder="Seu nome">
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control form-control-sm" placeholder="Seu email">
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control form-control-sm" rows="3" placeholder="Sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 btn-sm">Enviar</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ======== RODAPÉ ======== -->
+<footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">&copy; 2025 Minha Vitrine Digital - Todos os direitos reservados.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS Custom -->
+<script src="script.js"></script>
+
+</body>
+</html>

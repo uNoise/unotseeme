@@ -1,0 +1,26 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth; /* Rolagem suave */
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0.4)), 
+                url('img/banner.jpg') center/cover no-repeat;
+}
+
+/* Seções */
+section {
+    padding-top: 80px;
+}
+
+/* Formulário */
+form input, form textarea {
+    border-radius: 6px;
+}
+
+/* Títulos */
+h2 {
+    font-weight: 700;
+}
